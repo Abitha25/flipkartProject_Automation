@@ -7,7 +7,7 @@ import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(features="src/test/java/features",
 glue={"stepDefinition", "hooks"}, 
-plugin= {"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"},tags="@tc001")
+plugin= {"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"})
 public class testNGRunner extends AbstractTestNGCucumberTests  {
 	
 

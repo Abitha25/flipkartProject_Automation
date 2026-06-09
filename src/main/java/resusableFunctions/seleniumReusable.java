@@ -83,7 +83,7 @@ public class seleniumReusable extends library {
 	public void GetValue(WebElement element)
 	{
 		String text=element.getText();
-		System.out.println(text);
+	    logger.info("text get from element"+text);
 	}
 	public void dropdown_value(WebElement dpelement,String value) {
 		Select dp = new Select(dpelement);
