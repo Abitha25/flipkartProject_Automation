@@ -1,0 +1,10 @@
+pages\fashionCategoryPage.class
+stepDefinition\fashionCategory.class
+pages\addToCartPages.class
+pages\filters.class
+stepDefinition\multipleProductSearch.class
+stepDefinition\searchProduct.class
+pages\searchPage.class
+stepDefinition\addToCartFunctionality.class
+testRunner\testNGRunner.class
+stepDefinition\filterProduct.class
